@@ -1,0 +1,50 @@
+[
+  {
+    "id": "vless",
+    "name": "VLESS",
+    "category": "代理协议",
+    "costImpact": "本身不直接决定套餐售价，但决定老旧客户端是否需要升级或更换内核（如 Xray / sing-box / Mihomo）。"
+  },
+  {
+    "id": "shadowsocks",
+    "name": "Shadowsocks",
+    "category": "代理协议",
+    "costImpact": "客户端兼容面最广，多数免费开源软件可直接导入，几乎不产生额外软件购置成本。"
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan",
+    "category": "代理协议",
+    "costImpact": "基于 TLS 封装，主流 Mihomo/Clash/Shadowrocket 均支持，需注意机场是否提供通用订阅链接。"
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2",
+    "category": "代理协议",
+    "costImpact": "基于 QUIC/UDP，高丢包网络下吞吐特性不同；老版本客户端可能不支持，需确认软件内核版本。"
+  },
+  {
+    "id": "anytls",
+    "name": "AnyTLS",
+    "category": "代理协议",
+    "costImpact": "较新协议类型，在光速云等部分实测节点出现，旧版客户端可能无法解析，换机前需核对支持度。"
+  },
+  {
+    "id": "iepl",
+    "name": "IEPL 专线",
+    "category": "传输线路",
+    "costImpact": "品牌资料常作为中高价套餐溢价依据，但线路名称无法仅凭宣传验证，也不自动等同于永不波动。"
+  },
+  {
+    "id": "iplc",
+    "name": "IPLC 专线",
+    "category": "传输线路",
+    "costImpact": "常见于 25 元以上月付或定制档位，购买前需核对是否为全节点 IPLC 及是否伴随 2×/3× 高倍率扣流。"
+  },
+  {
+    "id": "bgp",
+    "name": "BGP 中转/直连",
+    "category": "传输线路",
+    "costImpact": "低价套餐更常见中转或直连方案，成本门槛较低，但晚高峰波动与节点倍率差异需要重点对比。"
+  }
+]

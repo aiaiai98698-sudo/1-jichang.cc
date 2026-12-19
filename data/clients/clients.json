@@ -1,0 +1,896 @@
+[
+  {
+    "id": "clash-verge-rev",
+    "slug": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "coreSupport": "桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "researchFocus": "Mihomo、Clash YAML、系统代理与TUN",
+    "summary": "Clash Verge Rev是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究Mihomo、Clash YAML、系统代理与TUN，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "56-83",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "开启系统代理是否就等于开启TUN？",
+        "answer": "不是。系统代理依赖应用遵循代理设置，TUN是另一类流量接管机制；具体权限、路由及行为取决于系统和客户端版本。"
+      },
+      {
+        "question": "Clash Verge Rev官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/clash-verge-rev/clash-verge-rev。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Verge Rev能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Verge Rev当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "v2rayn",
+    "slug": "v2rayn",
+    "name": "v2rayN",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "officialUrl": "https://github.com/2dust/v2rayN",
+    "coreSupport": "项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "researchFocus": "多核心、节点管理与配置格式",
+    "summary": "v2rayN是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多核心、节点管理与配置格式，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "84-111",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "为什么同一节点换核心后可能无法连接？",
+        "answer": "核心实现、传输参数与版本能力可能不同；应核对节点协议、TLS及传输配置，不能认为所有核心完全兼容。"
+      },
+      {
+        "question": "v2rayN官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/2dust/v2rayN。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayN能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayN当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "flclash",
+    "slug": "flclash",
+    "name": "FlClash",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、macOS、Linux",
+    "officialUrl": "https://github.com/concord-net/FlClash",
+    "coreSupport": "原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "researchFocus": "跨平台规则管理与Clash配置",
+    "summary": "FlClash是面向Windows、Android、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台规则管理与Clash配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "112-139",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "旧版下载链接是否需要更新？",
+        "answer": "需要检查项目迁移后的发布页与安装包签名；旧仓库跳转不代表任意镜像或同名安装包都可信。"
+      },
+      {
+        "question": "FlClash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/concord-net/FlClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "FlClash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及FlClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "clash-nyanpasu",
+    "slug": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "officialUrl": "https://github.com/LibNyanpasu/clash-nyanpasu",
+    "coreSupport": "原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "researchFocus": "桌面配置增强、内核与迁移",
+    "summary": "Clash Nyanpasu是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究桌面配置增强、内核与迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "140-167",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "能直接复用其他Clash客户端的全部设置吗？",
+        "answer": "不能保证。订阅内容、应用偏好、覆写脚本与内核设置是不同层次，迁移时须分别核对。"
+      },
+      {
+        "question": "Clash Nyanpasu官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/LibNyanpasu/clash-nyanpasu。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Nyanpasu能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Nyanpasu当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "hiddify",
+    "slug": "hiddify",
+    "name": "Hiddify",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "coreSupport": "项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "researchFocus": "跨平台多协议及配置导入",
+    "summary": "Hiddify是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台多协议及配置导入，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "168-195",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "自动选择节点是否保证最快？",
+        "answer": "不保证。选择逻辑依赖测试目标、网络波动与配置；一次探测的结果不等于长期体验。"
+      },
+      {
+        "question": "Hiddify官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/hiddify/hiddify-app。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Hiddify能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Hiddify当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "karing",
+    "slug": "karing",
+    "name": "Karing",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "officialUrl": "https://github.com/KaringX/karing",
+    "coreSupport": "项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "researchFocus": "多订阅、路由规则与sing-box生态",
+    "summary": "Karing是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多订阅、路由规则与sing-box生态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "196-223",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "支持Clash规则是否意味着所有Clash YAML都能直接使用？",
+        "answer": "不是。规则支持、配置解析与节点协议兼容性分别核对，不能以其中一项推断全部兼容。"
+      },
+      {
+        "question": "Karing官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/KaringX/karing。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Karing能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Karing当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "clash-mi",
+    "slug": "clash-mi",
+    "name": "Clash Mi",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "officialUrl": "https://github.com/KaringX/clashmi",
+    "coreSupport": "项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "researchFocus": "跨平台Mihomo与YAML配置",
+    "summary": "Clash Mi是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台Mihomo与YAML配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "224-251",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Clash Mi和Karing是同一个软件吗？",
+        "answer": "不是。它们是不同软件实体；应分别记录内核、配置能力、发行渠道与适用条件。"
+      },
+      {
+        "question": "Clash Mi官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/KaringX/clashmi。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Mi能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Mi当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "clash-party",
+    "slug": "clash-party",
+    "name": "Clash Party",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows（原资料）；macOS、Linux安装包需按发行版核对",
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party",
+    "coreSupport": "本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "researchFocus": "项目更名、配置迁移及覆写",
+    "summary": "Clash Party是面向Windows（原资料）；macOS、Linux安装包需按发行版核对的网络配置与连接管理软件档案。本文重点研究项目更名、配置迁移及覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "252-279",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Mihomo Party是不是停更了？",
+        "answer": "不能仅凭旧名称判断。原项目已以Clash Party名称发布；旧教程须标注对应版本，升级前备份配置。"
+      },
+      {
+        "question": "Clash Party官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/mihomo-party-org/clash-party。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Party能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Party当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "v2rayng",
+    "slug": "v2rayng",
+    "name": "v2rayNG",
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "coreSupport": "项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "researchFocus": "Android节点管理、Xray与v2fly",
+    "summary": "v2rayNG是面向Android的网络配置与连接管理软件档案。本文重点研究Android节点管理、Xray与v2fly，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "280-307",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "v2rayNG和v2rayN有什么区别？",
+        "answer": "前者面向Android，后者是桌面客户端，核心、界面及配置导入能力须按各自版本判断。"
+      },
+      {
+        "question": "v2rayNG官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/2dust/v2rayNG。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayNG能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayNG当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "clash-meta-for-android",
+    "slug": "clash-meta-for-android",
+    "name": "Clash Meta for Android",
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "coreSupport": "官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "researchFocus": "Android规则配置、VPN权限及订阅",
+    "summary": "Clash Meta for Android是面向Android的网络配置与连接管理软件档案。本文重点研究Android规则配置、VPN权限及订阅，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "308-335",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "与旧Clash for Android是什么关系？",
+        "answer": "两者不能仅凭名称视为相同发行包。应核实项目仓库、包名、维护状态与配置能力，旧教程单独标注。"
+      },
+      {
+        "question": "Clash Meta for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/MetaCubeX/ClashMetaForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Meta for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Meta for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "nekobox-android",
+    "slug": "nekobox-android",
+    "name": "NekoBox for Android",
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "officialUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "coreSupport": "原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "researchFocus": "历史客户端、维护归档及迁移",
+    "summary": "NekoBox for Android是面向Android的网络配置与连接管理软件档案。本文重点研究历史客户端、维护归档及迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "336-363",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "现在还适合把NekoBox列为首选吗？",
+        "answer": "不宜无条件推荐原归档项目。可保留历史资料与合法迁移指南，其他同名或分叉项目须单独验证。"
+      },
+      {
+        "question": "NekoBox for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/MatsuriDayo/NekoBoxForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "NekoBox for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及NekoBox for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "sing-box-android",
+    "slug": "sing-box-android",
+    "name": "sing-box for Android",
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "coreSupport": "官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "researchFocus": "官方图形客户端与原生配置",
+    "summary": "sing-box for Android是面向Android的网络配置与连接管理软件档案。本文重点研究官方图形客户端与原生配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "364-391",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "SFA能否导入任意机场订阅？",
+        "answer": "不能保证。原生配置、节点URI及其他客户端订阅格式不是同一概念，应核实当前客户端实际解析能力。"
+      },
+      {
+        "question": "sing-box for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "shadowrocket",
+    "slug": "shadowrocket",
+    "name": "Shadowrocket",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "officialUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "coreSupport": "App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "researchFocus": "Apple设备规则代理、订阅及购买条件",
+    "summary": "Shadowrocket是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究Apple设备规则代理、订阅及购买条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "priceModelNote": "App Store 付费软件（具体地区商店售价与内购以官方商店实时页面为准，与机场套餐费用独立计费）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "392-419",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "购买小火箭后还需要购买机场吗？",
+        "answer": "如果没有已有的兼容网络服务或服务器配置，仍需要另行取得合法可用的服务；软件购买与服务订阅不是同一费用。"
+      },
+      {
+        "question": "Shadowrocket官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/shadowrocket/id932747118。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Shadowrocket能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Shadowrocket当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "stash",
+    "slug": "stash",
+    "name": "Stash",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；Apple TV等以商店为准",
+    "officialUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "coreSupport": "App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "researchFocus": "Clash风格规则、策略组与覆写",
+    "summary": "Stash是面向iOS/iPadOS（原资料）；Apple TV等以商店为准的网络配置与连接管理软件档案。本文重点研究Clash风格规则、策略组与覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "priceModelNote": "App Store 付费软件（具体地区商店售价与内购以官方商店实时页面为准，与机场套餐费用独立计费）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "420-447",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Stash支持Clash配置是否代表完全兼容Mihomo？",
+        "answer": "不能如此推断。配置字段、策略组、覆写和协议实现存在版本差异，须核对文档与实际配置。"
+      },
+      {
+        "question": "Stash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Stash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Stash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "quantumult-x",
+    "slug": "quantumult-x",
+    "name": "Quantumult X",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "officialUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "coreSupport": "App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "researchFocus": "规则、请求重写、脚本与DNS",
+    "summary": "Quantumult X是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究规则、请求重写、脚本与DNS，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "priceModelNote": "App Store 付费软件（具体地区商店售价与内购以官方商店实时页面为准，与机场套餐费用独立计费）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "448-475",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Quantumult X能直接使用所有Clash订阅吗？",
+        "answer": "不保证。应区分专用配置格式、节点订阅及规则资源，第三方脚本或证书须审慎审核。"
+      },
+      {
+        "question": "Quantumult X官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/quantumult-x/id1443988620。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Quantumult X能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Quantumult X当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "surge-ios",
+    "slug": "surge-ios",
+    "name": "Surge 5",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "officialUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "coreSupport": "App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "researchFocus": "移动端网络诊断、规则与授权",
+    "summary": "Surge 5是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究移动端网络诊断、规则与授权，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "priceModelNote": "App Store 付费软件（具体地区商店售价与内购以官方商店实时页面为准，与机场套餐费用独立计费）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "476-503",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "购买iOS版本是否自动获得Mac授权？",
+        "answer": "不能假定。不同平台及授权类型可能具有不同购买条件，以官方授权说明为准。"
+      },
+      {
+        "question": "Surge 5官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/surge-5/id1442620678。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Surge 5能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge 5当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "sing-box-ios",
+    "slug": "sing-box-ios",
+    "name": "sing-box for iOS",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "coreSupport": "官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "researchFocus": "Apple官方客户端、配置及分发状态",
+    "summary": "sing-box for iOS是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究Apple官方客户端、配置及分发状态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "504-531",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "找不到旧名称的sing-box应用怎么办？",
+        "answer": "先检查项目官方Apple分发文档及当前商店入口；不能仅凭名称安装同名应用，也不建议使用来历不明的安装包。"
+      },
+      {
+        "question": "sing-box for iOS官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for iOS能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for iOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "streisand",
+    "slug": "streisand",
+    "name": "Streisand",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "officialUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "coreSupport": "App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "researchFocus": "多协议节点及Apple端版本条件",
+    "summary": "Streisand是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究多协议节点及Apple端版本条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "532-559",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "是否支持所有Hysteria版本？",
+        "answer": "不能只凭协议家族名称确认。Hysteria与Hysteria 2以及传输参数应按当前版本逐项核对。"
+      },
+      {
+        "question": "Streisand官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/streisand/id6450534064。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Streisand能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Streisand当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "potatso",
+    "slug": "potatso",
+    "name": "Potatso",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）",
+    "officialUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+    "coreSupport": "本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "researchFocus": "协议兼容、产品变化及软件付费",
+    "summary": "Potatso是面向iOS/iPadOS（原资料）的网络配置与连接管理软件档案。本文重点研究协议兼容、产品变化及软件付费，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "560-587",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Potatso还是只支持旧版Shadowsocks吗？",
+        "answer": "不是可靠的当前概括。当前商店说明已涉及Mihomo兼容，具体协议与收费规则应按版本及地区重新核对。"
+      },
+      {
+        "question": "Potatso官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/potatso/id1239860606。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Potatso能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Potatso当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "oneclick",
+    "slug": "oneclick",
+    "name": "OneClick",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "officialUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+    "coreSupport": "商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "researchFocus": "轻量客户端与软件身份辨别",
+    "summary": "OneClick是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究轻量客户端与软件身份辨别，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "588-615",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "OneClick是否代表所有同名应用都兼容？",
+        "answer": "不是。必须根据App Store产品ID及开发者身份确定软件，不能按同名搜索结果随意下载安装。"
+      },
+      {
+        "question": "OneClick官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "OneClick能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OneClick当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "surge-mac",
+    "slug": "surge-mac",
+    "name": "Surge Mac",
+    "platforms": [
+      "macOS"
+    ],
+    "platformsRaw": "macOS",
+    "officialUrl": "https://nssurge.com/support/mac/release-notes/",
+    "coreSupport": "官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "researchFocus": "桌面网络调试、授权及版本迁移",
+    "summary": "Surge Mac是面向macOS的网络配置与连接管理软件档案。本文重点研究桌面网络调试、授权及版本迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "priceModelNote": "App Store 付费软件（具体地区商店售价与内购以官方商店实时页面为准，与机场套餐费用独立计费）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "616-643",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "Surge Mac应该去哪里下载？",
+        "answer": "从开发者官网的发布与下载入口核对适用版本；不要把iOS应用商店版本与Mac独立安装程序混为一谈。"
+      },
+      {
+        "question": "Surge Mac官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://nssurge.com/support/mac/release-notes/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Surge Mac能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge Mac当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "sing-box-macos",
+    "slug": "sing-box-macos",
+    "name": "sing-box for macOS",
+    "platforms": [
+      "macOS"
+    ],
+    "platformsRaw": "macOS",
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "coreSupport": "官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "researchFocus": "Apple原生配置与独立安装包",
+    "summary": "sing-box for macOS是面向macOS的网络配置与连接管理软件档案。本文重点研究Apple原生配置与独立安装包，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "644-671",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "SFM与sing-box命令行内核相同吗？",
+        "answer": "不是同一交付形态。图形客户端提供平台管理功能，命令行核心侧重配置执行；版本及安装包须分别核对。"
+      },
+      {
+        "question": "sing-box for macOS官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for macOS能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for macOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "v2raya",
+    "slug": "v2raya",
+    "name": "v2rayA",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Linux、部分路由与网关（原资料）；项目亦列Windows、macOS",
+    "officialUrl": "https://github.com/v2rayA/v2rayA",
+    "coreSupport": "项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "researchFocus": "Web管理、Linux主机及透明代理",
+    "summary": "v2rayA是面向Linux、部分路由与网关（原资料）；项目亦列Windows、macOS的网络配置与连接管理软件档案。本文重点研究Web管理、Linux主机及透明代理，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "672-699",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "没有桌面环境的Linux设备能使用v2rayA吗？",
+        "answer": "原资料将其列为适合无传统桌面的场景。需核对服务运行环境、权限、管理界面访问范围与网络配置。"
+      },
+      {
+        "question": "v2rayA官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/v2rayA/v2rayA。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayA能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayA当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "sing-box-desktop",
+    "slug": "sing-box-desktop",
+    "name": "sing-box for Desktop",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "platformsRaw": "Linux（原资料）；官方目录另列Windows",
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "coreSupport": "本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "researchFocus": "官方桌面客户端与核心程序区分",
+    "summary": "sing-box for Desktop是面向Linux（原资料）；官方目录另列Windows的网络配置与连接管理软件档案。本文重点研究官方桌面客户端与核心程序区分，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "700-727",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "sing-box Desktop和命令行版本需要分别写教程吗？",
+        "answer": "可以合并在一个软件实体下分章节，明确图形版及核心程序的安装、配置方式差异，不应混用安装命令。"
+      },
+      {
+        "question": "sing-box for Desktop官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for Desktop能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Desktop当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "openclash",
+    "slug": "openclash",
+    "name": "OpenClash",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "officialUrl": "https://github.com/vernesong/OpenClash",
+    "coreSupport": "项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "researchFocus": "路由器规则代理与依赖核查",
+    "summary": "OpenClash是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究路由器规则代理与依赖核查，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "728-755",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "为什么路由器能安装插件却可能无法正常联网？",
+        "answer": "插件、核心、CPU架构、固件、防火墙和DNS配置分别影响运行；应依据日志定位，不宜盲目替换网络规则。"
+      },
+      {
+        "question": "OpenClash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/vernesong/OpenClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "OpenClash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OpenClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "passwall2",
+    "slug": "passwall2",
+    "name": "PassWall2",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "officialUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+    "coreSupport": "项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "researchFocus": "LuCI、多核心及访问控制",
+    "summary": "PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "756-783",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "PassWall2与PassWall是同一个安装包吗？",
+        "answer": "不应混同。确认项目名、插件包名、固件及依赖，分别阅读文档并保留恢复方案。"
+      },
+      {
+        "question": "PassWall2官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/Openwrt-Passwall/openwrt-passwall2。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "PassWall2能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及PassWall2当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "nikki",
+    "slug": "nikki",
+    "name": "Nikki",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "officialUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "coreSupport": "本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "researchFocus": "Mihomo透明代理与固件前置条件",
+    "summary": "Nikki是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究Mihomo透明代理与固件前置条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "784-811",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "OpenWrt 23.05可以直接使用当前Nikki吗？",
+        "answer": "当前所查README要求OpenWrt 24.10及以上，不能按当前版本直接承诺兼容23.05；历史版本单独核实。"
+      },
+      {
+        "question": "Nikki官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/nikkinikki-org/OpenWrt-nikki。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Nikki能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Nikki当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "id": "homeproxy",
+    "slug": "homeproxy",
+    "name": "HomeProxy",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt/ImmortalWrt环境（具体固件需核实）",
+    "officialUrl": "https://github.com/immortalwrt/homeproxy",
+    "coreSupport": "项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "researchFocus": "sing-box路由代理、固件与架构",
+    "summary": "HomeProxy是面向OpenWrt/ImmortalWrt环境（具体固件需核实）的网络配置与连接管理软件档案。本文重点研究sing-box路由代理、固件与架构，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "priceModelNote": "开源或免费分发客户端（具体版本与授权协议以官方项目页为准，软件本身不含机场节点流量）",
+    "sourceFile": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sourceLineRange": "812-1000",
+    "sourceDate": "2026-12-09",
+    "qaItems": [
+      {
+        "question": "所有OpenWrt路由器都支持HomeProxy吗？",
+        "answer": "不能保证。应检查固件分支、CPU架构、依赖包及项目支持范围，先备份再进行合法网络管理。"
+      },
+      {
+        "question": "HomeProxy官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/immortalwrt/homeproxy。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "HomeProxy能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及HomeProxy当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  }
+]

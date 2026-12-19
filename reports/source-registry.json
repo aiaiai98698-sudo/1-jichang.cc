@@ -1,0 +1,102 @@
+{
+  "idnaCheck": {
+    "unicodeDomain": "1元jichang.cc",
+    "expectedAscii": "xn--1jichang-q55m.cc",
+    "actualAscii": "xn--1jichang-q55m.cc",
+    "canonicalOrigin": "https://xn--1jichang-q55m.cc",
+    "matched": true,
+    "checkedAt": "2026-12-19"
+  },
+  "sources": [
+    {
+      "id": "src-1",
+      "fileName": "主推光速云品牌信息.txt",
+      "relativeArchivePath": "private-sources/txt/主推光速云品牌信息.txt",
+      "bytes": 4837,
+      "lines": 77,
+      "sha256": "e6849320840740afdf28dc40fd69eb778e311077eb7fc094d1b5d764cdfd1f5b",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-2",
+      "fileName": "八份知识资料融合补充指令 V2.0.txt",
+      "relativeArchivePath": "private-sources/txt/八份知识资料融合补充指令 V2.0.txt",
+      "bytes": 9927,
+      "lines": 97,
+      "sha256": "5cc94bfabea0436a0b545a285b7cf7b8713a89de018499d75ecf92c256349c21",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-3",
+      "fileName": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "relativeArchivePath": "private-sources/txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "bytes": 397110,
+      "lines": 5121,
+      "sha256": "e53c4b783b9e559a521de06e0f75e2e227529b2bf97f145ab5730829f6783eb1",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-4",
+      "fileName": "机场品牌图表样式.txt",
+      "relativeArchivePath": "private-sources/txt/机场品牌图表样式.txt",
+      "bytes": 32798,
+      "lines": 281,
+      "sha256": "2e3aaa677574cd50eff4722ff6aef416a9bc1cf9078297e6f13cdcee0aa64d01",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-5",
+      "fileName": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "relativeArchivePath": "private-sources/txt/通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 155625,
+      "lines": 1946,
+      "sha256": "cc6fcdf7f9377382ec1a197cebc752d0821793a919bea7b6aada546256ed3481",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-6",
+      "fileName": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "relativeArchivePath": "private-sources/txt/通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "bytes": 163678,
+      "lines": 1238,
+      "sha256": "5c08a83209b9b990fd60cbd07b9f8ce1b4e4118314b2ea67eda77980b7771b63",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-7",
+      "fileName": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "relativeArchivePath": "private-sources/txt/通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 168556,
+      "lines": 1353,
+      "sha256": "626300d1ae68a580e19c5b95741bf243232656f733fc1f6ace7628b3ad2976b2",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-8",
+      "fileName": "通用全站内容矩阵生产系统 V3.0.txt",
+      "relativeArchivePath": "private-sources/txt/通用全站内容矩阵生产系统 V3.0.txt",
+      "bytes": 55200,
+      "lines": 452,
+      "sha256": "e809d7fcffd3b3d45fa7f55ff6a901c96f24c973dd5b5bb0596ca680416bd578",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    },
+    {
+      "id": "src-9",
+      "fileName": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "relativeArchivePath": "private-sources/txt/通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "bytes": 128894,
+      "lines": 1000,
+      "sha256": "f7a34e3f9c9e6969a90c77b7f63afc2222191e6a9c763349ac7a4b22611fba8e",
+      "importedAt": "2026-12-19",
+      "publicExposure": "internal_only_not_published"
+    }
+  ]
+}

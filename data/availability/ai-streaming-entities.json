@@ -1,0 +1,44 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT / OpenAI",
+    "category": "AI 工具",
+    "note": "不同节点与客户端形态（Web vs App）存在差异，如光速云部分香港节点在 2026-08-19 测试中显示“仅APP(HK)”，不可等同于全区网页可用。"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "AI 工具",
+    "note": "对 IP 风险与地区政策敏感，品牌资料声明不等于任意账号长期可用。"
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini",
+    "category": "AI 工具",
+    "note": "在 2026-08-19 光速云三网切片图中，日本/香港/台湾/美国节点多显示失败，新加坡/土耳其/马来西亚节点显示解锁，体现出极强的节点地区差异。"
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "category": "流媒体",
+    "note": "需区分自制剧与非自制剧解锁，以及不同地区片库归属。"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "category": "流媒体",
+    "note": "需关注是否出现地区识别偏移（如部分台湾/新加坡/香港节点在测试中显示“送中(CN)”）。"
+  },
+  {
+    "id": "disney-plus",
+    "name": "Disney+",
+    "category": "流媒体",
+    "note": "对机房 IP 较为敏感，同一机场不同地区节点表现分化显著。"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "category": "流媒体/跨境",
+    "note": "受节点 IP 属性、客户端环境与账号注册地共同影响，单次解锁切片不构成长期商业保证。"
+  }
+]

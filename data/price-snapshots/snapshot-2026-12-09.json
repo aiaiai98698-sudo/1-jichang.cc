@@ -1,0 +1,128 @@
+{
+  "snapshotId": "snapshot-2026-12-09-v22",
+  "snapshotDate": "2026-12-09",
+  "computedAt": "2026-12-19",
+  "totalBrands": 34,
+  "recommendedBrandsCount": 15,
+  "otherBrandsCount": 19,
+  "historicalBrandsCount": 4,
+  "totalRawPriceRows": 231,
+  "verifiedInStockCount": 0,
+  "pendingVerificationCount": 155,
+  "historicalPlanCount": 76,
+  "limitedTimePlanCount": 30,
+  "missingTrafficCount": 7,
+  "cycleDistributionRaw": {
+    "月付": 93,
+    "年付": 41,
+    "一次性付费": 36,
+    "季付": 19,
+    "1年": 2,
+    "半年付": 16,
+    "两年付": 12,
+    "三年付": 12
+  },
+  "monthlyStats": {
+    "totalMonthlyRows": 93,
+    "regularNonHistoricalMonthlyRows": 77,
+    "minMonthlyPriceCents": 500,
+    "maxMonthlyPriceCents": 68000,
+    "medianMonthlyPriceCents": 5500,
+    "le1Yuan": 0,
+    "le5Yuan": 1,
+    "le10Yuan": 2,
+    "le15Yuan": 5,
+    "le15CleanCount": 3,
+    "le15CleanBrandCount": 2,
+    "le20Yuan": 15,
+    "le25Yuan": 25,
+    "histogram": [
+      {
+        "label": "≤1元",
+        "count": 0,
+        "nonHistoricalCount": 0
+      },
+      {
+        "label": "1.01-10元",
+        "count": 2,
+        "nonHistoricalCount": 2
+      },
+      {
+        "label": "10.01-15元",
+        "count": 3,
+        "nonHistoricalCount": 2
+      },
+      {
+        "label": "15.01-20元",
+        "count": 10,
+        "nonHistoricalCount": 9
+      },
+      {
+        "label": "20.01-25元",
+        "count": 10,
+        "nonHistoricalCount": 9
+      },
+      {
+        "label": "25.01-40元",
+        "count": 12,
+        "nonHistoricalCount": 11
+      },
+      {
+        "label": "40.01-80元",
+        "count": 18,
+        "nonHistoricalCount": 15
+      },
+      {
+        "label": "80.01-150元",
+        "count": 21,
+        "nonHistoricalCount": 18
+      },
+      {
+        "label": ">150元",
+        "count": 17,
+        "nonHistoricalCount": 12
+      }
+    ],
+    "lowestMonthlyPlan": {
+      "id": "xiaoming-cloud-p01",
+      "brandId": "xiaoming-cloud",
+      "brandName": "小明 Cloud",
+      "brandSlug": "xiaoming-cloud",
+      "planName": "月付-600G",
+      "rawCycleText": "月付",
+      "billingCycle": "monthly",
+      "billingMonths": 1,
+      "currency": "CNY",
+      "rawPriceText": "¥5",
+      "priceCents": 500,
+      "monthlyEquivalentCents": 500,
+      "rawTrafficText": "600GB",
+      "trafficGb": 600,
+      "resetRuleRaw": "每月",
+      "isResetMonthly": true,
+      "isOneTimeTotal": false,
+      "isAnnualTotalTraffic": false,
+      "nominalYuanPerGb": 0.0083,
+      "isHistorical": false,
+      "isLimitedTime": false,
+      "isDiscountExcluded": false,
+      "trafficMultiplierNote": null,
+      "evidenceType": "user_supplied",
+      "verificationStatus": "pending_verification",
+      "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "sourceLine": 2431,
+      "sourceDate": "2026-12-09",
+      "notes": []
+    }
+  },
+  "annualStats": {
+    "totalAnnualRows": 43,
+    "minAnnualTotalCents": 2000,
+    "minAnnualMonthlyEqCents": 167
+  },
+  "oneTimeStats": {
+    "totalOneTimeRows": 36,
+    "minOneTimeCents": 9900
+  },
+  "heroDirectAnswer": "本次资料中的 93 条月付价格记录，尚未发现 1 元月付套餐（≤1 元记录为 0 条）。最低月付记录为 5 元（小明 Cloud 600GB 档），实际在售状态仍需核实。"
+}

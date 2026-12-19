@@ -1,0 +1,50 @@
+# 1元机场 (1元jichang.cc / xn--1jichang-q55m.cc) — Apache 静态部署规则
+Options -Indexes +FollowSymLinks
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+# 正确声明 Pagefind 与现代静态资源 MIME 类型
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType application/wasm .wasm
+  AddType application/json .json
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType application/octet-stream .pf_fragment .pf_index .pf_meta
+</IfModule>
+
+# HTTPS 与规范域名跳转（防死循环，兼容反代 X-Forwarded-Proto）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # 仅在生产域名主机上启用规范跳转，避免破坏 localhost / 预览域名
+  RewriteCond %{HTTP_HOST} ^www\.xn--1jichang-q55m\.cc$ [NC]
+  RewriteRule ^(.*)$ https://xn--1jichang-q55m.cc/$1 [R=301,L]
+
+  RewriteCond %{HTTP_HOST} ^xn--1jichang-q55m\.cc$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^(.*)$ https://xn--1jichang-q55m.cc/$1 [R=301,L]
+</IfModule>
+
+# 安全响应头与分资源缓存（不含 X-Robots-Tag: noindex）
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^robots\.txt$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(sitemap|rss)\.xml$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(webp|png|jpg|jpeg|svg|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Gzip / Brotli 静态压缩
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>

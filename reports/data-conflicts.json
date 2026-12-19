@@ -1,0 +1,92 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "detail": "专档列出4档套餐（轻量版99元/年、极速版25元/月、斯诺克147元一次性、定制版680元/月）；母档案另含流光版34元、量子版68元、无界版138元共7档。已全部保留并标注跨文件来源差异。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "detail": "优惠码 AMM 标注为新人优惠券，但具体折扣比例、有效期、适用套餐及续费是否适用均未提供明确数值，禁止虚构折扣。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "detail": "详细价格表（137元/年100GB/月、27元/月200GB）与旧摘要存在口径差异，按附录A以详细价格表优先并保留旧记录追溯。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "detail": "详细月付24元144GB与旧100GB存在差异；两个优惠码候选已保留待核实。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "detail": "原始档案包含重复前缀链接 `https://https://...`（已按附录A采用修正版本并留存原文追溯）。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "detail": "原档案开头已记载注册地址与2026运营记录，末尾缺失项仍标未获取；邀请码 leon 源自用户反馈，折扣与条款待核验。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "detail": "第三方订阅旧汇总与专属客户端正文存在冲突，未自动确认兼容。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "detail": "原文括号“按月购买”与96元年付详细表存在冲突，按实际年付口径记录。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "detail": "部分低价年付仅给出近似月均折算说明时，严格以原表实际标价记录，不自行反推未列明付款总额。",
+    "status": "open_pending_verification"
+  }
+]

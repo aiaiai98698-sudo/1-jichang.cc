@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="40" viewBox="0 0 196 40" fill="none" role="img" aria-label="1元机场 1元jichang.cc">
+  <g>
+    <path d="M26.5 5.4C29.8 3.8 33.4 5.8 33.1 9.2C32.8 11.6 30.8 13.0 28.4 12.8" stroke="#C93619" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M17.6 5.2H29.4C30.6 5.2 31.6 6.2 31.6 7.4V19.2L16.8 34.0C15.7 35.1 13.9 35.1 12.8 34.0L4.8 26.0C3.7 24.9 3.7 23.1 4.8 22.0L17.6 5.2Z" fill="#E84623"/>
+    <circle cx="25.3" cy="11.4" r="2.4" fill="#FCFAF7" stroke="#A65B00" stroke-width="1.1"/>
+    <path d="M13.5 18.8L16.0 16.5H17.9V27.2H15.4V19.4L13.5 21.0V18.8Z" fill="#FFFFFF"/>
+  </g>
+  <text x="42" y="21.5" fill="#191919" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="-0.02em">1元机场</text>
+  <text x="42" y="34.5" fill="#667085" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="500">1元jichang.cc</text>
+</svg>

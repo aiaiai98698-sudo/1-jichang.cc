@@ -1,0 +1,66 @@
+{
+  "sourceFile": "主推光速云品牌信息.txt",
+  "verifiedLink": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+  "couponCode": "AMM",
+  "couponNote": "新人优惠券（具体折扣、有效期、适用套餐及续费规则均待核实）",
+  "specialFilePlans": [
+    {
+      "name": "轻量版",
+      "priceYuan": 99,
+      "cycle": "年付",
+      "traffic": "69GB/月",
+      "monthlyEqYuan": 8.25,
+      "discountable": false
+    },
+    {
+      "name": "极速版",
+      "priceYuan": 25,
+      "cycle": "月付",
+      "traffic": "168GB/月",
+      "monthlyEqYuan": 25,
+      "discountable": true,
+      "longTermDiscounts": "半年9折 / 年付8折 / 两年75折 / 三年7折（待核实）"
+    },
+    {
+      "name": "致敬斯诺克147永久套餐",
+      "priceYuan": 147,
+      "cycle": "一次性付费",
+      "traffic": "247GB总量",
+      "monthlyEqYuan": null,
+      "discountable": false,
+      "note": "“永久”为品牌原始产品描述，不承诺服务永久存在，不是每月重置"
+    },
+    {
+      "name": "定制版",
+      "priceYuan": 680,
+      "cycle": "月付",
+      "traffic": "500GB/月",
+      "monthlyEqYuan": 680,
+      "discountable": true,
+      "note": "按需独立部署，线下确认线路与独享IP条件"
+    }
+  ],
+  "extraPlansInMasterArchiveOnly": [
+    {
+      "name": "流光版",
+      "priceYuan": 34,
+      "cycle": "月付",
+      "traffic": "268GB/月",
+      "status": "母档案收录，专档未单列，在售待核实"
+    },
+    {
+      "name": "量子版",
+      "priceYuan": 68,
+      "cycle": "月付",
+      "traffic": "568GB/月",
+      "status": "母档案收录，专档未单列，在售待核实"
+    },
+    {
+      "name": "无界版",
+      "priceYuan": 138,
+      "cycle": "月付",
+      "traffic": "900GB/月",
+      "status": "母档案收录，专档未单列，在售待核实"
+    }
+  ]
+}

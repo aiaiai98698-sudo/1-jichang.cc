@@ -1,0 +1,637 @@
+[
+  {
+    "id": "promo-guangsuyun",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "brandSlug": "guangsuyun",
+    "codes": [
+      "AMM"
+    ],
+    "rawDescription": "**基础数据**：2020年运营（资料记载）；优惠码 AMM；年付入门99元/年、69GB/月，折合8.25元/月；月付入门25元/168GB。",
+    "discountType": "unknown_new_user_coupon",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "79-233",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-twilight",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "brandSlug": "twilight",
+    "codes": [
+      "muguang5555"
+    ],
+    "rawDescription": "**基础数据**：2023年运营 ／ 20元/月 120GB/月 ／ 优惠码 `muguang5555`；暮光加速以跨平台、多设备及 BGP 智能调度为资料定位。年付轻量版109元/年、70GB/月，折合约9.08元/月；月付20元/120GB起，并有多档一次性流量与定制套餐。适合关注付费周期、设备覆盖及日常办公的用户。优惠码资料为 muguang5555。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "234-380",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-flycat",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "brandSlug": "flycat",
+    "codes": [
+      "flycat888"
+    ],
+    "rawDescription": "**基础数据**：2023年运营 ／ 年付约7元/月 50GB/月 ／ 优惠码 `flycat888`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "381-524",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-breezenet",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "brandSlug": "breezenet",
+    "codes": [
+      "flat888"
+    ],
+    "rawDescription": "**基础数据**：2023年运营（资料记载）；详细表年付137元/100GB每月，折合约11.42元/月；优惠码 flat888。旧摘要7元/月、50GB作为历史记录保留。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "525-667",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-dalaoyun",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "brandSlug": "dalaoyun",
+    "codes": [
+      "dly888"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `dly888`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "668-797",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-xingdaomeng",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "brandSlug": "xingdaomeng",
+    "codes": [
+      "nmw888"
+    ],
+    "rawDescription": "**基础数据**：2020年运营 ／ 年付约8元/月 60GB/月 ／ 优惠码 `nmw888`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "798-943",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-jilianyun",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "brandSlug": "jilianyun",
+    "codes": [
+      "ji8888"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 18元/月 100GB/月 ／ 优惠码 `ji8888`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "944-1070",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-speedworld",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "brandSlug": "speedworld",
+    "codes": [
+      "sss1111"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `sss1111`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1071-1202",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-invisible",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "brandSlug": "invisible",
+    "codes": [],
+    "rawDescription": "- 优惠码候选：yxr888、moon80（后者资料称8折，适用范围未标注）。；隐形人以 IPLC 及专属客户端为资料定位，不提供第三方订阅。详细套餐表记录24元/月、144GB，年付109元、80GB/月，另有大流量及一次性套餐。适合偏好登录即用的用户；旧流量记录与优惠码存在差异，不能把品牌宣传的晚高峰表现视为实测。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1203-1353",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-u1s1",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "brandSlug": "u1s1",
+    "codes": [
+      "akaka"
+    ],
+    "rawDescription": "**基础数据**：2025年运营 ／ 20元/月 120GB/月 ／ 优惠码 `akaka`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1354-1499",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-weitu",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "brandSlug": "weitu",
+    "codes": [
+      "weitu666"
+    ],
+    "rawDescription": "**基础数据**：2023年运营（资料记载）；14.9元/月、100GB为节假日限时档；常规普通版19.90元/月、150GB；优惠码 weitu666。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1500-1647",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-guangnianti",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "brandSlug": "guangnianti",
+    "codes": [
+      "gnt6666"
+    ],
+    "rawDescription": "**基础数据**：2025年运营 ／ 18元/月 110GB/月 ／ 优惠码 `gnt6666`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1648-1775",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-kuaili",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "brandSlug": "kuaili",
+    "codes": [
+      "kl888",
+      "kuaili101"
+    ],
+    "rawDescription": "优惠码：kl888 八折折扣，三年付六折优惠码kuaili101",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1776-1934",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-ermaoyun",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "brandSlug": "ermaoyun",
+    "codes": [
+      "ermao5555"
+    ],
+    "rawDescription": "**基础数据**：2023年运营 ／ 20元/月 130GB/月 ／ 优惠码 `ermao5555`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "1935-2078",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-roxi",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "brandSlug": "roxi",
+    "codes": [
+      "leon"
+    ],
+    "rawDescription": "用户反馈记载邀请码 leon；实际优惠金额及条件未确认",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2079-2315",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-xiaoming-cloud",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "brandSlug": "xiaoming-cloud",
+    "codes": [
+      "xm688"
+    ],
+    "rawDescription": "**基础数据**：2024年运营、优惠码 xm688",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2316-2462",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-worryfree",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "brandSlug": "worryfree",
+    "codes": [
+      "wuyou666"
+    ],
+    "rawDescription": "**基础数据**：2025年运营 ／ 19元/月 100GB/月 ／ 优惠码 `wuyou666`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2463-2608",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-firefly",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "brandSlug": "firefly",
+    "codes": [
+      "firefly"
+    ],
+    "rawDescription": "- 优惠码：firefly；**折扣：**8折；限制：（年付版不适用）。；历史资料：2026-08-09记录 IPLC + VLESS，团队年限宣传、原生IP、支付宝/USDT（无微信）；优惠码 firefly（新用户8折）、季9折/半年85折/年8折及叠加说法均为历史资料，当前规则未提供完整说明。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2609-2785",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-yuzoucloud",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "brandSlug": "yuzoucloud",
+    "codes": [
+      "YUZHOU553"
+    ],
+    "rawDescription": "- 优惠码：YUZHOU553（历史资料称新用户8折）",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "historical",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2786-2918",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-civetnet",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "brandSlug": "civetnet",
+    "codes": [],
+    "rawDescription": "- 优惠码候选：lmao888、lingmao（后者资料称8折、年付小包不适用）。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "2919-3060",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-yifanyun",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "brandSlug": "yifanyun",
+    "codes": [
+      "1FLYYUN"
+    ],
+    "rawDescription": "**基础数据**：2025年运营；20元/月、150GB；优惠码1FLYYUN（9折）。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3061-3200",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-sogoyun",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "brandSlug": "sogoyun",
+    "codes": [],
+    "rawDescription": "- 优惠码候选：SOGO10000、sss777（前者资料称9折、限制未标注）。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3201-3344",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-kexinyun",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "brandSlug": "kexinyun",
+    "codes": [
+      "kkk333"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 25元/月 150GB/月 ／ 优惠码 `kkk333`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3345-3472",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-flashleap",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "brandSlug": "flashleap",
+    "codes": [
+      "shanyue"
+    ],
+    "rawDescription": "- 优惠码：shanyue；**折扣：**8折；限制：（仅限闪动 / 飞跃 / 瞬移 / 跃迁，年付版不适用）。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3473-3612",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-globalcloud",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "brandSlug": "globalcloud",
+    "codes": [],
+    "rawDescription": "- 优惠码候选：qq88、qqy7777（前者资料称8折、限制未标注）。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3613-3756",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-shandianshu",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "brandSlug": "shandianshu",
+    "codes": [
+      "sd88"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `sd88`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3757-3883",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-yunjiexian",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "brandSlug": "yunjiexian",
+    "codes": [
+      "yjx888"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `yjx888`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "3884-4011",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-liulianyun",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "brandSlug": "liulianyun",
+    "codes": [
+      "ll88"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `ll88`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4012-4138",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-shenxing",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "brandSlug": "shenxing",
+    "codes": [
+      "xs0077"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约14元/月 120GB/月 ／ 优惠码 `xs0077`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4139-4264",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-huanqiuti",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "brandSlug": "huanqiuti",
+    "codes": [
+      "HQ66"
+    ],
+    "rawDescription": "**基础数据**：2024年运营 ／ 年付约5.6元/月 60GB/月 ／ 优惠码 `HQ66`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4265-4391",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-tiziyun",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "brandSlug": "tiziyun",
+    "codes": [
+      "tiziyun"
+    ],
+    "rawDescription": "**基础数据**：2025年运营 ／ 年付约7.4元/月 60GB/月 ／ 优惠码 `tiziyun`",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "pending_verification",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4392-4523",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-lingdongcloud",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "brandSlug": "lingdongcloud",
+    "codes": [],
+    "rawDescription": "- 优惠码：未提供",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "historical",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4524-4685",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-wavenet",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "brandSlug": "wavenet",
+    "codes": [],
+    "rawDescription": "- 优惠码：未提供",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "historical",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4686-4844",
+    "sourceDate": "2026-12-09"
+  },
+  {
+    "id": "promo-edgenova",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "brandSlug": "edgenova",
+    "codes": [
+      "TH888"
+    ],
+    "rawDescription": "- 优惠码：TH888（8 折）；- 提供新用户优惠码。",
+    "discountType": "vendor_reported_note",
+    "verifiedDiscountPercent": null,
+    "appliesToNewUsersOnly": null,
+    "renewalRule": "续费价格与折扣延续条件未知，需以结算页实付为准。",
+    "validUntil": null,
+    "status": "historical",
+    "sourceFile": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLineRange": "4845-4979",
+    "sourceDate": "2026-12-09"
+  }
+]

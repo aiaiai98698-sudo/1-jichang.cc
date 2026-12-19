@@ -1,0 +1,60 @@
+{
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0",
+  "auditMode": "strict_read_only",
+  "auditedAt": "2026-12-19T18:02:00+08:00",
+  "project": {
+    "brandName": "1元机场",
+    "displayDomain": "1元jichang.cc",
+    "canonicalOrigin": "https://xn--1jichang-q55m.cc",
+    "framework": "VitePress 1.6.4 + Vue 3.5 + TypeScript 5.7 (SSG)",
+    "expectedIndexable": true,
+    "deploymentTargets": ["Apache 2.4 (.htaccess)", "Cloudflare Pages (_headers + .node-version)"]
+  },
+  "baseline": {
+    "totalDistHtmlPages": 81,
+    "indexableCanonicalPages": 80,
+    "sitemapUrls": 80,
+    "rssItems": 30,
+    "totalBuiltHanChars": 389331,
+    "pagefindIndexedPages": 80,
+    "pagefindIndexedWords": 60241,
+    "pagefindIndexedFilters": 2,
+    "e3SampledPages": 37,
+    "e3TestedViewports": [320, 375, 390, 430, 768, 820, 1024, 1280, 1440, 1920]
+  },
+  "healthSummary": {
+    "initialTentativeWeightedScore": 88.07,
+    "postFixTentativeWeightedScore": 96.27,
+    "totalCoveragePercent": 80.33,
+    "counts": {
+      "PASS": 23,
+      "WARN": 2,
+      "FAIL": 0,
+      "BLOCKED": 3,
+      "NOT_RUN": 3,
+      "N/A": 0
+    },
+    "launchGate": "LOCAL_READY_PENDING_PRODUCTION_DEPLOY_AND_HUMAN_PRICE_VERIFICATION"
+  },
+  "completedChecks": [
+    "E1_config_and_source_baseline",
+    "E2_full_81_page_static_seo_schema_links_depth",
+    "E3_37_url_browser_http_10_viewport_pagefind_nojs",
+    "E3_production_dns_reachability_probe"
+  ],
+  "blockedOrNotRun": [
+    "CRAWL-05: 生产域名 xn--1jichang-q55m.cc 当前 DNS ENOTFOUND (BLOCKED)",
+    "CRAWL-06: GSC / Bing 站长平台真实索引数据未接入 (BLOCKED)",
+    "UX-06: 生产 Apache / Cloudflare Pages 真实边缘响应头实测 (BLOCKED)",
+    "CONT-05: 跨站正文语料未提供 (NOT_RUN)",
+    "GEO-05: 外部 AI 搜索抓取与引用验证 (NOT_RUN)",
+    "UX-05: 生产现场 Core Web Vitals 第 75 百分位数据 (NOT_RUN)"
+  ],
+  "deliverables": [
+    "reports/Preventive_SEO_Audit_Report.md",
+    "reports/site-url-inventory.csv",
+    "reports/site-content-depth-audit.csv",
+    "reports/preventive-seo-findings.json",
+    "reports/preventive-seo-progress.json"
+  ]
+}

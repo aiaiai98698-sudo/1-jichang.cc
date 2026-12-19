@@ -1,0 +1,32 @@
+[
+  {
+    "id": "risk-annual-prepay",
+    "title": "低价年付一次性预付风险",
+    "severity": "high",
+    "summary": "宣传“8元/月”但需一次实付 96–109 元；若服务中途调整或无法适配设备，后续月份难以按比例退回。"
+  },
+  {
+    "id": "risk-promo-renewal",
+    "title": "首月特惠与续费跳涨",
+    "severity": "medium",
+    "summary": "首期使用新人优惠或节假日限量价，次月/次年恢复原价或无法续费，导致全年总支出远高于首期直觉。"
+  },
+  {
+    "id": "risk-multiplier",
+    "title": "高流量倍率隐性缩水",
+    "severity": "high",
+    "summary": "标称 100GB 月流量若主力节点为 2× 或 3× 倍率，实际可用传输量分别缩水至 50GB 与 33.3GB。"
+  },
+  {
+    "id": "risk-client-lockin",
+    "title": "专属客户端限制与额外软件成本",
+    "severity": "medium",
+    "summary": "部分低价套餐不支持 Clash/Shadowrocket 第三方订阅，或 iOS 端需另购付费客户端，形成隐性附加支出。"
+  },
+  {
+    "id": "risk-historical-status",
+    "title": "历史档案与停止更新误判",
+    "severity": "medium",
+    "summary": "资料停更不等于已确认跑路，但历史记录同样不能当作当前在售与正常运营证明。"
+  }
+]
